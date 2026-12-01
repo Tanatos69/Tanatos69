@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.kimi.com/apiv2-files/sign-obj/kimi-fs%2Ffiles%2Fblob%2Faf72548af0c8a33757233f8b582f81a0a7922fbe1dce20d588b7f658c48fa3e1?filename=noir-hero.jpg&sig=Y9RhXXQJKeWcMypigV2GpWIlVh9VBpmbkk37qVN5oi0=&t=o" alt="Tanatos69 — adversarial systems, selected experiments, built in public." width="100%" />
+  <img src="assets/noir-hero.svg" alt="Tanatos69 — adversarial systems, selected experiments, built in public." width="100%" />
 </div>
 
 ## Curatorial statement
