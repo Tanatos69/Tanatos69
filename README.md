@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/noir-hero.svg" alt="Tanatos69 — adversarial systems, selected experiments, built in public." width="100%" />
+  <img src="assets/noir-hero.jpg" alt="Tanatos69 — adversarial systems, selected experiments, built in public." width="100%" />
 </div>
 
 ## Curatorial statement
