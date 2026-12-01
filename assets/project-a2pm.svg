@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="A2PM project card">
+<rect width="900" height="540" fill="#0B0B0A"/>
+<rect x="1.5" y="1.5" width="897" height="537" fill="none" stroke="#E8E0D0" stroke-opacity=".22" stroke-width="3"/>
+<path d="M54 76H846" stroke="#E8E0D0" stroke-opacity=".18"/>
+<text x="54" y="52" fill="#A68A56" font-family="monospace" font-size="20" letter-spacing="4">RESEARCH / ADVERSARIAL ML</text>
+<text x="845" y="52" text-anchor="end" fill="#77736B" font-family="monospace" font-size="20" letter-spacing="3">/01</text>
+<g opacity=".5"><text x="815" y="305" text-anchor="end" fill="#A68A5633" font-family="Georgia,serif" font-size="300">01</text>
+<g fill="none" stroke="#E8E0D0" stroke-opacity=".3" stroke-width="3"><path d="M90 260L250 130L410 230L565 105L760 250"/><path d="M90 260L410 230L760 250M250 130L565 105"/></g>
+<g fill="#7F1D2D"><circle cx="90" cy="260" r="10"/><circle cx="250" cy="130" r="10"/><circle cx="410" cy="230" r="10"/><circle cx="565" cy="105" r="10"/><circle cx="760" cy="250" r="10"/></g></g>
+<text x="54" y="380" fill="#E8E0D0" font-family="Georgia, 'Times New Roman', serif" font-size="74">A2PM</text>
+<rect x="54" y="414" width="104" height="7" fill="#7F1D2D"/>
+<text x="54" y="478" fill="#A68A56" font-family="monospace" font-size="20" letter-spacing="2">PYTHON · IOT SECURITY</text>
+</svg>

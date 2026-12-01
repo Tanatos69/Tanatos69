@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Concept Portfolio project card">
+<rect width="900" height="540" fill="#0B0B0A"/>
+<rect x="1.5" y="1.5" width="897" height="537" fill="none" stroke="#E8E0D0" stroke-opacity=".22" stroke-width="3"/>
+<path d="M54 76H846" stroke="#E8E0D0" stroke-opacity=".18"/>
+<text x="54" y="52" fill="#A68A56" font-family="monospace" font-size="20" letter-spacing="4">WEB / IDENTITY</text>
+<text x="845" y="52" text-anchor="end" fill="#77736B" font-family="monospace" font-size="20" letter-spacing="3">/03</text>
+<text x="820" y="320" text-anchor="end" fill="#A68A5633" font-family="Georgia,serif" font-size="320">03</text>
+<g transform="translate(570 100)" fill="none" stroke="#E8E0D0" stroke-opacity=".32" stroke-width="4"><rect width="220" height="160"/><rect x="28" y="30" width="164" height="100"/><path d="M110 160V210M50 210H170"/></g>
+<circle cx="300" cy="170" r="100" fill="none" stroke="#7F1D2D" stroke-width="8" stroke-opacity=".65"/>
+<text x="54" y="380" fill="#E8E0D0" font-family="Georgia, 'Times New Roman', serif" font-size="74">Concept Portfolio</text>
+<rect x="54" y="414" width="104" height="7" fill="#7F1D2D"/>
+<text x="54" y="478" fill="#A68A56" font-family="monospace" font-size="20" letter-spacing="2">JAVASCRIPT · NEXT.JS</text>
+</svg>
